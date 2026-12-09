@@ -38,6 +38,11 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          fetch-depth: 0 # Fetch the entire Git history.
+          # No 'ref' is specified here, so it defaults to the ref that triggered the workflow
+          # (e.g., the branch you pushed to, or the commit for a PR).
+          # This is usually what you want for deploying the current state.
+          # Upload entire repository
           path: '.'
       - name: Deploy to GitHub Pages
         id: deployment
