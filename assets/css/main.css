@@ -2860,7 +2860,7 @@ input, select, textarea {
 		transition: background-color 0.2s ease-in-out;
 		background-color: transparent;
 		border-radius: 5px;
-		/* border: 0; */
+		/* This border is a hack to make the send button more bold */
 		border: solid 2px rgba(255, 255, 255, 0.625);
 		box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.125);
 		color: #ffffff !important;
