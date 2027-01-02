@@ -23,19 +23,18 @@
 				<!-- Wrapper -->
 					<section id="wrapper">
 						<header>
-						<br /><br /><br /><br /><br /><br />
 						</header>
 						<!-- Content -->
 							<div class="wrapper">
 								<div class="inner">
 									<div style="display: flex; justify-content: center; align-items: center; height: 400px;">
-										<a href="#" class=""><img src="images/emine-face.jpeg" alt="Centered" style="max-width:100%; height:auto; border-radius: 50%; object-fit: cover; width: 250px; height: 250px;">
+										<a class=""><img src="images/emine-face.jpeg" alt="Centered" style="max-width:100%; height:auto; border-radius: 50%; object-fit: cover; width: 250px; height: 250px;">
 										</a>
 									</div>
 									<h2 class="center"><strong>Emine Yarar</strong></h2>
 									<p>Emine is a full-stack developer with Cobol as her primary language, holding a background in Master in Computer Engineering from UIO. She has extensive experience in the public sector, where she has worked on mission-critical systems within the e-health domain, covering both development and operations. Emine is a cheerful, good-natured person who is always ready to help. In previous projects, she has served in roles such as developer and DevLead. Colleagues describe her as someone with a high capacity for work who loves solving problems.</p>
 
-									<p>In her spare time, she mostly enjoys watching series with her girlfriend, playing video games with friends, or following football. She also has a keen interest in politics and history—well above average—and spends a significant portion of her day listening to podcasts or watching content on YouTube. Emine also like Money, Hermes, Gucci, Louis Vuitton and of course shopping.</p>
+									<p>In her spare time, she mostly enjoys watching series with her girlfriend, playing video games with friends, or following football. She also has a keen interest in politics and history—well above average—and spends a significant portion of her day listening to podcasts or watching content on YouTube.</p>
 									
 									<br /><br />
 
@@ -64,25 +63,55 @@
 						<div class="inner">
 							<h2 class="major">Get in touch</h2>
 							<p>Please contact Emine if you have any questions or would like to discuss potential business opportunities or you wont to learn more about the chamber.</p>
-							<form method="post" action="#">
+								<form
+									action="https://www.form-to-email.com/api/s/sTtdpR2XEJW6"
+									method="POST"
+									enctype="multipart/form-data"
+								>
+									<label>Name:
+										<input type="text" name="name" required />
+									</label>
+									<label>Email address:
+										<input type="email" name="email" required />
+									</label>
+									<label>Message:
+										<textarea name="message" required></textarea>
+									</label>
+									<!-- Submitted files will be attached to email -->
+									<label>Resume:
+										<input type="file" name="resume" />
+									</label>
+
+									<button>Send Message</button>
+								</form>
+
+
+							<!-- <form 	method="post" action="#"
+									action="https://www.form-to-email.com/api/s/sTtdpR2XEJW6"
+									method="POST"
+                                	enctype="multipart/form-data"
+                            >
+
+                                
+
 								<div class="fields">
 									<div class="field">
 										<label for="name">Name</label>
-										<input type="text" name="name" id="name" autocomplete="name" />
+										<input type="text" name="name" id="name" autocomplete="name" required/>
 									</div>
 									<div class="field">
 										<label for="email">Email</label>
-										<input type="email" name="email" id="email" autocomplete="off" />
+										<input type="email" name="email" id="email" autocomplete="off" required />
 									</div>
 									<div class="field">
 										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="4" autocomplete="language"></textarea>
+										<textarea name="message" id="message" rows="4" autocomplete="language" required></textarea>
 									</div>
 								</div>
 								<ul class="actions">
 									<li><input type="submit" value="Send Message" /></li>
 								</ul>
-							</form>
+							</form> -->
 							<ul class="contact">
 								<li class="icon solid fa-home">
 									Oslo<br />
